@@ -452,7 +452,7 @@ The descriptions summarize the subjects covered by the official course pages. Th
 **Recorded period:** January 2024 to September 2026  
 **Institution providing the materials:** HarvardX — Harvard University, through [Harvard Online](https://harvardonline.harvard.edu/program/data-science) and [edX](https://www.edx.org/certificates/professional-certificate/harvardx-data-science)  
 **Reference program:** Data Science Professional Certificate  
-**Learning format:** Independent study using educational materials available through the free audit track  
+**Learning format:** Independent study using educational materials provided by HarvardX  
 **Fields:** Data Science, Statistics, Probability, R Programming, Data Visualization, Statistical Inference, Predictive Modeling, and Machine Learning
 
 ### Overview
@@ -465,7 +465,7 @@ The curriculum combines statistical theory, computational methods, and practical
 
 The **Knowledge and Skills Addressed** sections summarize concepts and competencies covered by the materials, without independently assessing proficiency. They do not imply an individual assessment, grade, or credential issued by HarvardX.
 
-> **Nature of these studies:** The edX free audit track offers access to selected course materials but does not award a verified certificate or academic credit. These entries describe independent learning and should not be interpreted as formal admission to Harvard University, verified completion of each course, or award of the Data Science Professional Certificate.
+> **Nature of these studies:** These entries document independent learning using HarvardX educational materials, without formal admission to Harvard University, academic credit, certificates issued by HarvardX, or award of the Data Science Professional Certificate. They do not represent verified completion of the referenced courses.
 
 ### Chronological Record of Studies
 
@@ -591,10 +591,9 @@ The **Knowledge and Skills Addressed** sections summarize concepts and competenc
 
 - **Source of content:** Official Harvard Online course pages and the HarvardX Data Science Professional Certificate overview on edX.
 - **Source of dates:** Personal learning records, verified by the author; these are dates of independent study, not dates of certificate issuance.
-- **Learning format:** Independent learning using materials available through the edX free audit track.
-- **Access limitations:** Free audit access may be limited in duration and may not include all assessments.
+- **Learning format:** Independent study using educational materials provided by HarvardX.
 - **Learning outcomes:** Topics and competencies addressed by the materials, not confirmation of individual grades or assessments.
-- **Certification:** No verified certificates, academic credit, or award of the Professional Certificate are claimed.
+- **Certification:** No certificates were issued by HarvardX. These independent studies did not confer academic credit or the Data Science Professional Certificate.
 - **Academic status:** These studies do not imply formal admission to Harvard University.
 - **References:** Nine official Harvard Online course links and two institutional program references.
 
