@@ -1,14 +1,14 @@
 # 👨‍💻 Rafael Perrotta
 
-Data Analytics • Data Science • Artificial Intelligence • Operations Research • Mathematical Optimization
+Data Science • Artificial Intelligence • Operations Research • Mathematical Optimization
 
 ---
 
 ## 📌 About
-- Bachelor Science: Computer Science
-- Postgraduate: Data Science
+- Bachelor of Science in Computer Science
+- Postgraduate Specialization in Data Science
 
-Graduated in Computer Science and completed a postgraduate specialization in Data Science. Has experience in data analysis, data science, artificial intelligence, operations research, and mathematical optimization. Applies computational and quantitative methods to investigate complex problems and develop solutions that support analysis and decision-making. Academic interests include data science, artificial intelligence, operations research, mathematical optimization, and theory of computation.
+I hold a bachelor's degree in Computer Science and have completed a postgraduate specialization in Data Science. My professional experience encompasses data science, artificial intelligence, operations research, and mathematical optimization. I apply computational and quantitative methods to investigate complex problems and develop solutions that support analysis and decision-making. My academic interests include data science, artificial intelligence, operations research, mathematical optimization, and theory of computation.
 
 ---
 
@@ -47,7 +47,7 @@ Graduated in Computer Science and completed a postgraduate specialization in Dat
 
 ---
 
-## 📊 Data Science, Analytics, and Business Intelligence Tools
+## 📊 Data Science and Business Intelligence Tools
 
 ![NumPy](https://img.shields.io/badge/NumPy-2C2D72?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white)
@@ -62,7 +62,7 @@ Graduated in Computer Science and completed a postgraduate specialization in Dat
 
 ---
 
-## 🔧 Data Engineering and Distributed Analytics Tools
+## 🔧 Data Engineering and Distributed Computing Tools
 
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-2C2D72?style=for-the-badge&logo=apachespark&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PySpark-2C2D72?style=for-the-badge)
@@ -129,7 +129,7 @@ Graduated in Computer Science and completed a postgraduate specialization in Dat
 
 ---
 
-## 📐 Mathematical Optimization Techniques
+## 📐 Mathematical Optimization Formulations
 
 ![Linear Programming](https://img.shields.io/badge/Linear%20Programming%20%28LP%29-2C2D72?style=for-the-badge)
 ![Integer Linear Programming](https://img.shields.io/badge/Integer%20Linear%20Programming%20%28ILP%29-2C2D72?style=for-the-badge)
@@ -151,7 +151,7 @@ Graduated in Computer Science and completed a postgraduate specialization in Dat
 
 ---
 
-## 🧩 Programming Paradigms
+## 🧩 Programming Paradigms and Approaches
 
 ### Imperative Programming
 
@@ -163,11 +163,14 @@ Graduated in Computer Science and completed a postgraduate specialization in Dat
 
 ![Functional Programming](https://img.shields.io/badge/Functional%20Programming-2C2D72?style=for-the-badge)
 ![Logic Programming](https://img.shields.io/badge/Logic%20Programming-2C2D72?style=for-the-badge)
-![Query Languages](https://img.shields.io/badge/Query%20Languages-2C2D72?style=for-the-badge)
 
 ### Generic Programming
 
 ![Generic Programming](https://img.shields.io/badge/Generic%20Programming-2C2D72?style=for-the-badge)
+
+### Query Languages
+
+![Query Languages](https://img.shields.io/badge/Query%20Languages-2C2D72?style=for-the-badge)
 
 ---
 
@@ -252,9 +255,9 @@ Graduated in Computer Science and completed a postgraduate specialization in Dat
 
 ### Overview
 
-This document brings together **13 independent studies** undertaken using materials published by **MIT OpenCourseWare (OCW)**. The entries are arranged chronologically according to the dates recorded in the personal inventory/LinkedIn profile. These dates **do not necessarily correspond to the academic terms in which MIT originally taught the courses**.
+This section documents **13 independent studies** undertaken using materials published by **MIT OpenCourseWare (OCW)**. The entries are arranged chronologically according to dates recorded and confirmed by the author in personal study records. These dates **do not necessarily correspond to the academic terms in which MIT originally taught the courses**.
 
-The descriptions summarize the subjects covered by the official course pages. The **Knowledge and Skills Developed** sections describe learning outcomes that **can result from studying the materials in full and completing the associated exercises**. They do not imply an individual assessment, grade, or certification issued by MIT.
+The descriptions summarize the subjects covered by the official course pages. The **Knowledge and Skills Addressed** sections summarize concepts and competencies covered by the materials. They do not establish which exercises were completed or independently assess proficiency. They do not imply an individual assessment, grade, or certification issued by MIT.
 
 > **Nature of these studies:** MIT OpenCourseWare is an open learning resource. OCW **does not provide enrollment, academic credit, grades, certificates, or formal recognition of course completion**. These entries document independent learning, not MIT-certified courses. See [MIT's official explanation](https://support.learn.mit.edu/hc/en-us/articles/44087247470619-Are-there-certificates-or-credit-for-MIT-OpenCourseWare-courses).
 
@@ -268,7 +271,7 @@ The descriptions summarize the subjects covered by the official course pages. Th
 
 **Description:** An introduction to programming in C and C++, emphasizing explicit memory management, pointers, structures, dynamic allocation, and object-oriented principles. Topics include classes, constructors, destructors, inheritance, polymorphism, templates, and components of the C++ Standard Library.
 
-**Knowledge and Skills Developed:** Thorough study and hands-on exercises can develop an understanding of the differences between memory management in C and object-oriented abstractions in C++; the ability to implement data structures and programs with greater control over computational resources; and awareness of common issues involving pointers, memory, and code organization.
+**Knowledge and Skills Addressed:** Thorough study and hands-on exercises can develop an understanding of the differences between memory management in C and object-oriented abstractions in C++; the ability to implement data structures and programs with greater control over computational resources; and awareness of common issues involving pointers, memory, and code organization.
 
 **Reference:** [MIT OpenCourseWare — 6.088](https://ocw.mit.edu/courses/6-088-introduction-to-c-memory-management-and-c-object-oriented-programming-january-iap-2010/)
 
@@ -280,7 +283,7 @@ The descriptions summarize the subjects covered by the official course pages. Th
 
 **Description:** The dynamics and thermodynamics of the tropical atmosphere, including radiative-convective equilibrium, large-scale atmospheric circulation, intraseasonal variability, the El Niño–Southern Oscillation (ENSO), and tropical cyclones.
 
-**Knowledge and Skills Developed:** Thorough study can support interpretation of the physical mechanisms behind tropical climate, connections across scales of atmospheric circulation, analysis of climate variability, and an understanding of conceptual and quantitative models used in meteorology.
+**Knowledge and Skills Addressed:** Thorough study can support interpretation of the physical mechanisms behind tropical climate, connections across scales of atmospheric circulation, analysis of climate variability, and an understanding of conceptual and quantitative models used in meteorology.
 
 **Reference:** [MIT OpenCourseWare — 12.811](https://ocw.mit.edu/courses/12-811-tropical-meteorology-spring-2011/)
 
@@ -292,7 +295,7 @@ The descriptions summarize the subjects covered by the official course pages. Th
 
 **Description:** Foundations of linear optimization and its extensions, including mathematical problem formulation, geometric interpretations, the simplex method, duality, sensitivity analysis, robust optimization, network flows, interior-point methods, and selected topics in discrete and semidefinite optimization.
 
-**Knowledge and Skills Developed:** Studying the materials and solving the problems can develop the ability to formulate objective functions and constraints, analyze properties of optimal solutions, interpret duality and sensitivity, and identify appropriate algorithms for different classes of optimization problems.
+**Knowledge and Skills Addressed:** Studying the materials and solving the problems can develop the ability to formulate objective functions and constraints, analyze properties of optimal solutions, interpret duality and sensitivity, and identify appropriate algorithms for different classes of optimization problems.
 
 **Reference:** [MIT OpenCourseWare — 6.251J](https://ocw.mit.edu/courses/6-251j-introduction-to-mathematical-programming-fall-2009/)
 
@@ -304,7 +307,7 @@ The descriptions summarize the subjects covered by the official course pages. Th
 
 **Description:** Integer, mixed-integer, and combinatorial optimization, covering mathematical formulations, relaxations, computational complexity, duality, the geometry and algebra of integer optimization, cutting-plane methods, enumeration techniques, heuristics, and approximation algorithms.
 
-**Knowledge and Skills Developed:** Comprehensive study can build the ability to represent discrete decisions using integer and binary variables, assess the strength of relaxations, understand major solution methods, and analyze allocation, selection, and planning problems involving combinatorial constraints.
+**Knowledge and Skills Addressed:** Comprehensive study can build the ability to represent discrete decisions using integer and binary variables, assess the strength of relaxations, understand major solution methods, and analyze allocation, selection, and planning problems involving combinatorial constraints.
 
 **Reference:** [MIT OpenCourseWare — 15.083J](https://ocw.mit.edu/courses/15-083j-integer-programming-and-combinatorial-optimization-fall-2009/)
 
@@ -316,7 +319,7 @@ The descriptions summarize the subjects covered by the official course pages. Th
 
 **Description:** Mathematical and computational approaches to large-scale data analysis, focusing on the Dynamic Distributed Dimensional Data Model (D4M), sparse matrix structures, associative arrays, distributed databases, and connections among linear algebra, graphs, and data processing.
 
-**Knowledge and Skills Developed:** The materials provide a foundation for reasoning about mathematical representations of large-scale datasets, sparse data processing, links between computation and storage, and the application of algebraic operations to data analysis problems.
+**Knowledge and Skills Addressed:** The materials provide a foundation for reasoning about mathematical representations of large-scale datasets, sparse data processing, links between computation and storage, and the application of algebraic operations to data analysis problems.
 
 **Reference:** [MIT OpenCourseWare — RES.LL-005](https://ocw.mit.edu/courses/res-ll-005-mathematics-of-big-data-and-machine-learning-january-iap-2020/)
 
@@ -328,7 +331,7 @@ The descriptions summarize the subjects covered by the official course pages. Th
 
 **Description:** Methods for extracting information from observations in conjunction with physical and mathematical models. Topics include inverse problems, least squares, singular value decomposition, covariance, recursive estimation, Kalman filtering, data assimilation, and spectral analysis techniques.
 
-**Knowledge and Skills Developed:** Comprehensive study can develop the ability to connect observational data to models, identify estimation problems, interpret uncertainty and the limitations of solutions, and apply concepts from linear algebra and statistics to the analysis of dynamic systems.
+**Knowledge and Skills Addressed:** Comprehensive study can develop the ability to connect observational data to models, identify estimation problems, interpret uncertainty and the limitations of solutions, and apply concepts from linear algebra and statistics to the analysis of dynamic systems.
 
 **Reference:** [MIT OpenCourseWare — 12.864](https://ocw.mit.edu/courses/12-864-inference-from-data-and-models-spring-2005/)
 
@@ -340,7 +343,7 @@ The descriptions summarize the subjects covered by the official course pages. Th
 
 **Description:** Theoretical topics at the intersection of mathematics, statistics, algorithms, and data science, including high-dimensional principal component analysis, manifold learning, diffusion maps, spectral clustering, concentration inequalities, sparse recovery, and random graph models.
 
-**Knowledge and Skills Developed:** Studying the materials can deepen understanding of the mathematical foundations of dimensionality reduction, clustering, and information recovery methods, while supporting the interpretation of assumptions, limitations, and theoretical guarantees underlying data analysis algorithms.
+**Knowledge and Skills Addressed:** Studying the materials can deepen understanding of the mathematical foundations of dimensionality reduction, clustering, and information recovery methods, while supporting the interpretation of assumptions, limitations, and theoretical guarantees underlying data analysis algorithms.
 
 **Reference:** [MIT OpenCourseWare — 18.S096](https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/)
 
@@ -352,7 +355,7 @@ The descriptions summarize the subjects covered by the official course pages. Th
 
 **Description:** An introduction to data mining methods used to recognize patterns, identify relationships, and make predictions, with applications in business problems, fraud detection, customer management, credit, and investments. The materials bring together statistical and artificial intelligence perspectives.
 
-**Knowledge and Skills Developed:** Completing the materials can support an understanding of knowledge discovery in databases, the selection of analytical techniques, and the strengths and limitations of data mining methods in real-world settings.
+**Knowledge and Skills Addressed:** Studying the materials can support an understanding of knowledge discovery in databases, the selection of analytical techniques, and the strengths and limitations of data mining methods in real-world settings.
 
 **Reference:** [MIT OpenCourseWare — 15.062](https://ocw.mit.edu/courses/15-062-data-mining-spring-2003/)
 
@@ -364,7 +367,7 @@ The descriptions summarize the subjects covered by the official course pages. Th
 
 **Description:** An introduction to computational problem-solving, including Python programming, control structures, functions, decomposition, abstraction, algorithms, and program development. The two references represent related versions of introductory material with different organization and pacing.
 
-**Knowledge and Skills Developed:** Completing the activities can develop the ability to design algorithmic solutions, write and test Python programs, decompose problems into functions, and strengthen computational thinking. The two versions can be used as complementary references without implying two certificates or two formally completed MIT courses.
+**Knowledge and Skills Addressed:** Studying the materials and working through the activities can develop the ability to design algorithmic solutions, write and test Python programs, decompose problems into functions, and strengthen computational thinking. The two versions can be used as complementary references without implying two certificates or two formally completed MIT courses.
 
 **References:**
 1. [MIT OpenCourseWare — 6.0001: Introduction to Computer Science and Programming in Python](https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/)
@@ -378,7 +381,7 @@ The descriptions summarize the subjects covered by the official course pages. Th
 
 **Description:** Theoretical and mathematical foundations of quantum computing, including quantum states and operations, Simon's, Shor's, and Grover's algorithms, quantum computational models, error correction, cryptography, and fault tolerance.
 
-**Knowledge and Skills Developed:** Comprehensive study can help compare classical and quantum computational models, explain the significance of representative quantum algorithms, and understand challenges associated with error correction and the implementation of quantum systems.
+**Knowledge and Skills Addressed:** Comprehensive study can help compare classical and quantum computational models, explain the significance of representative quantum algorithms, and understand challenges associated with error correction and the implementation of quantum systems.
 
 **Reference:** [MIT OpenCourseWare — 18.435J](https://ocw.mit.edu/courses/18-435j-quantum-computation-fall-2003/)
 
@@ -390,7 +393,7 @@ The descriptions summarize the subjects covered by the official course pages. Th
 
 **Description:** An integrated study of machine learning and statistical methods for prediction. Topics include classification, regression, clustering, validation, generalization, regularization, support vector machines (SVM), boosting, statistical learning theory, and Bayesian methods.
 
-**Knowledge and Skills Developed:** Thorough engagement with the materials can support the comparison of predictive techniques, recognition of overfitting and underfitting, evaluation of generalization performance, and understanding of the probabilistic and statistical foundations of machine learning algorithms.
+**Knowledge and Skills Addressed:** Thorough engagement with the materials can support the comparison of predictive techniques, recognition of overfitting and underfitting, evaluation of generalization performance, and understanding of the probabilistic and statistical foundations of machine learning algorithms.
 
 **Reference:** [MIT OpenCourseWare — 15.097](https://ocw.mit.edu/courses/15-097-prediction-machine-learning-and-statistics-spring-2012/)
 
@@ -402,7 +405,7 @@ The descriptions summarize the subjects covered by the official course pages. Th
 
 **Description:** Programming methods and languages applied to scientific research. The 2011 version introduces FORTRAN, C, C++, MATLAB, and Mathematica, emphasizing algorithm design, development, and verification. The 2024 version updates the material with Python, Julia, C/C++, Jupyter, techniques for learning from data and models, and cloud and high-performance computing workflows.
 
-**Knowledge and Skills Developed:** Thorough study and practical exercises can develop the ability to implement, compare, and verify scientific programs; make informed choices among programming languages and tools; and apply computational methods to the analysis of physical phenomena, data, and models.
+**Knowledge and Skills Addressed:** Thorough study and practical exercises can develop the ability to implement, compare, and verify scientific programs; make informed choices among programming languages and tools; and apply computational methods to the analysis of physical phenomena, data, and models.
 
 **References:**
 1. [MIT OpenCourseWare — 12.010 (Fall 2011)](https://ocw.mit.edu/courses/12-010-computational-methods-of-scientific-programming-fall-2011/)
@@ -416,7 +419,7 @@ The descriptions summarize the subjects covered by the official course pages. Th
 
 **Description:** Mathematical applications in finance, bringing together linear algebra, probability, statistics, stochastic processes, regression, numerical methods, and topics in investment and pricing. The two references provide related versions of the course, including an updated 2024 edition.
 
-**Knowledge and Skills Developed:** Comprehensive study can build the ability to interpret quantitative models used in finance, understand connections between mathematical assumptions and investment decisions, and develop a foundation for analyzing risk, returns, and financial modeling methods.
+**Knowledge and Skills Addressed:** Comprehensive study can build the ability to interpret quantitative models used in finance, understand connections between mathematical assumptions and investment decisions, and develop a foundation for analyzing risk, returns, and financial modeling methods.
 
 **References:**
 1. [MIT OpenCourseWare — 18.S096: Topics in Mathematics with Applications in Finance (Fall 2013)](https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/)
@@ -424,7 +427,7 @@ The descriptions summarize the subjects covered by the official course pages. Th
 
 ### Inventory Summary
 
-| Metric | Count |
+| Metric | Value |
 |---|---:|
 | Independent studies recorded | 13 |
 | Entries with one reference | 10 |
@@ -435,10 +438,10 @@ The descriptions summarize the subjects covered by the official course pages. Th
 ### Scope and Transparency
 
 - **Source of content:** Official MIT OpenCourseWare pages used to describe the subjects covered by each study.
-- **Source of dates:** Personal inventory/LinkedIn; they are not certification dates or the original MIT academic terms.
-- **Learning outcomes:** The skills described represent potential educational outcomes from thorough study and completion of exercises, without claiming an individual assessment by MIT.
-- **Verification:** MIT OCW does not issue certificates or academic credit. This document serves as an independent learning record and a curated reference for studies and projects.
-- **Links:** All 16 official URLs in this document were supplied directly by the author of the inventory. Entries 9, 12, and 13 each include two references to different versions of the materials.
+- **Source of dates:** Personal study records confirmed by the author; they are not certification dates or the original MIT academic terms.
+- **Learning outcomes:** The topics and competencies listed are based on the referenced materials; they do not claim individual assessment by MIT.
+- **Verification:** MIT OCW does not issue certificates or academic credit. This section serves as an independent learning record and a curated reference for studies and projects.
+- **Links:** The 16 course-reference links correspond to the materials listed in this section. Entries 9, 12, and 13 each include two references to different versions of the materials.
 
 **Institutional source:** [MIT OpenCourseWare](https://ocw.mit.edu/) · [Official policy on certificates and credit](https://support.learn.mit.edu/hc/en-us/articles/44087247470619-Are-there-certificates-or-credit-for-MIT-OpenCourseWare-courses)
 
@@ -454,13 +457,13 @@ The descriptions summarize the subjects covered by the official course pages. Th
 
 ### Overview
 
-This document brings together **9 independent studies** based on educational materials published by **HarvardX** through the edX platform as part of the *Data Science Professional Certificate* program.
+This section documents **9 independent studies** based on educational materials published by **HarvardX** through the edX platform as part of the *Data Science Professional Certificate* program.
 
-The entries are arranged chronologically according to **study dates confirmed in the personal learning record by its author**. These dates refer to independent learning activities, not to certificate issuance or formal academic enrollment at Harvard University.
+The entries are arranged chronologically according to **study dates recorded and confirmed by the author**. These dates refer to independent learning activities, not to certificate issuance or formal academic enrollment at Harvard University.
 
 The curriculum combines statistical theory, computational methods, and practical data analysis using R. Topics include exploratory data analysis, visualization, probability, inference, regression, data wrangling, reproducible workflows, and machine learning.
 
-The **Knowledge and Skills Developed** sections describe outcomes that can result from thorough study of the relevant materials and exercises. They do not imply an individual assessment, grade, or credential issued by HarvardX.
+The **Knowledge and Skills Addressed** sections summarize concepts and competencies covered by the materials, without independently assessing proficiency. They do not imply an individual assessment, grade, or credential issued by HarvardX.
 
 > **Nature of these studies:** The edX free audit track offers access to selected course materials but does not award a verified certificate or academic credit. These entries describe independent learning and should not be interpreted as formal admission to Harvard University, verified completion of each course, or award of the Data Science Professional Certificate.
 
@@ -474,7 +477,7 @@ The **Knowledge and Skills Developed** sections describe outcomes that can resul
 
 **Description:** An introduction to R programming and its applications in data analysis. Topics include data types, vectors, indexing, arithmetic operations, functions, conditional statements, loops, sorting, elementary data manipulation, and introductory visualization.
 
-**Knowledge and Skills Developed:** Thorough study and practical exercises can develop basic R programming skills, the ability to manipulate and explore datasets, and familiarity with computational approaches to analytical problems.
+**Knowledge and Skills Addressed:** Thorough study and practical exercises can develop basic R programming skills, the ability to manipulate and explore datasets, and familiarity with computational approaches to analytical problems.
 
 **Reference:** [Harvard Online — Data Science: R Basics](https://harvardonline.harvard.edu/course/data-science-r-basics)
 
@@ -486,7 +489,7 @@ The **Knowledge and Skills Developed** sections describe outcomes that can resul
 
 **Description:** Principles of statistical graphics for exploring, interpreting, and communicating information. Topics include exploratory data analysis, the `ggplot2` package, graphical representations, and visualization design.
 
-**Knowledge and Skills Developed:** Comprehensive study can support the creation and interpretation of graphics, the selection of appropriate displays, recognition of visual biases, and communication of analytical findings.
+**Knowledge and Skills Addressed:** Comprehensive study can support the creation and interpretation of graphics, the selection of appropriate displays, recognition of visual biases, and communication of analytical findings.
 
 **Reference:** [Harvard Online — Data Science: Visualization](https://harvardonline.harvard.edu/course/data-science-visualization)
 
@@ -498,7 +501,7 @@ The **Knowledge and Skills Developed** sections describe outcomes that can resul
 
 **Description:** Foundations of probability theory for data science and statistical reasoning. Topics include random variables, independence, distributions, expected values, standard errors, Monte Carlo simulation, and the Central Limit Theorem.
 
-**Knowledge and Skills Developed:** Study of the materials and exercises can develop probabilistic reasoning, interpretation of uncertainty, and an understanding of simulation methods and concepts underlying statistical inference.
+**Knowledge and Skills Addressed:** Study of the materials and exercises can develop probabilistic reasoning, interpretation of uncertainty, and an understanding of simulation methods and concepts underlying statistical inference.
 
 **Reference:** [Harvard Online — Data Science: Probability](https://harvardonline.harvard.edu/course/data-science-probability)
 
@@ -510,7 +513,7 @@ The **Knowledge and Skills Developed** sections describe outcomes that can resul
 
 **Description:** Methods for drawing conclusions from observed data and analyzing uncertainty. Topics include sampling variability, estimation, standard errors, margins of error, confidence intervals, statistical significance, and statistical modeling.
 
-**Knowledge and Skills Developed:** Comprehensive study can strengthen interpretation of statistical estimates, understanding of confidence intervals and uncertainty, and critical evaluation of assumptions underlying data-driven conclusions.
+**Knowledge and Skills Addressed:** Comprehensive study can strengthen interpretation of statistical estimates, understanding of confidence intervals and uncertainty, and critical evaluation of assumptions underlying data-driven conclusions.
 
 **Reference:** [Harvard Online — Data Science: Inference and Modeling](https://harvardonline.harvard.edu/course/data-science-inference-modeling)
 
@@ -522,7 +525,7 @@ The **Knowledge and Skills Developed** sections describe outcomes that can resul
 
 **Description:** Tools and workflows supporting reproducible and organized data science projects. Topics include Unix/Linux command-line tools, Git, GitHub, RStudio, project organization, and reproducible reports.
 
-**Knowledge and Skills Developed:** Thorough study and practice can improve project organization, source-code version management, documentation, and reproducible analytical workflows.
+**Knowledge and Skills Addressed:** Thorough study and practice can improve project organization, source-code version management, documentation, and reproducible analytical workflows.
 
 **Reference:** [Harvard Online — Data Science: Productivity Tools](https://harvardonline.harvard.edu/course/data-science-productivity-tools)
 
@@ -534,7 +537,7 @@ The **Knowledge and Skills Developed** sections describe outcomes that can resul
 
 **Description:** Methods to import, organize, clean, and transform datasets for analysis. Topics include data manipulation in R, the `dplyr` package, tidy data, string processing, and dates and times.
 
-**Knowledge and Skills Developed:** Practical study can develop the ability to identify data-quality issues, transform datasets, and prepare information for visualization, statistical analysis, and machine learning.
+**Knowledge and Skills Addressed:** Practical study can develop the ability to identify data-quality issues, transform datasets, and prepare information for visualization, statistical analysis, and machine learning.
 
 **Reference:** [Harvard Online — Data Science: Wrangling](https://harvardonline.harvard.edu/course/data-science-wrangling)
 
@@ -546,7 +549,7 @@ The **Knowledge and Skills Developed** sections describe outcomes that can resul
 
 **Description:** Foundations and applications of linear regression for examining relationships between variables. Topics include simple and multiple regression, coefficients, explanatory variables, prediction, confounding, and interpreting models in R.
 
-**Knowledge and Skills Developed:** Comprehensive study can support formulation and interpretation of regression models, analysis of statistical relationships, and recognition of confounding and model assumptions.
+**Knowledge and Skills Addressed:** Comprehensive study can support formulation and interpretation of regression models, analysis of statistical relationships, and recognition of confounding and model assumptions.
 
 **Reference:** [Harvard Online — Data Science: Linear Regression](https://harvardonline.harvard.edu/course/data-science-linear-regression)
 
@@ -558,7 +561,7 @@ The **Knowledge and Skills Developed** sections describe outcomes that can resul
 
 **Description:** Methods for developing and evaluating machine learning models using R. Topics include predictive modeling, cross-validation, model assessment, regularization, and recommendation systems.
 
-**Knowledge and Skills Developed:** Study and exercises can build familiarity with machine learning workflows, evaluation of predictive performance, methods to control overfitting, and applications of statistical learning.
+**Knowledge and Skills Addressed:** Study and exercises can build familiarity with machine learning workflows, evaluation of predictive performance, methods to control overfitting, and applications of statistical learning.
 
 **Reference:** [Harvard Online — Data Science: Building Machine Learning Models](https://harvardonline.harvard.edu/course/data-science-machine-learning-models)
 
@@ -570,13 +573,13 @@ The **Knowledge and Skills Developed** sections describe outcomes that can resul
 
 **Description:** An integrative course designed to apply the program's concepts to a practical data science problem, bringing together data preparation, visualization, inference, regression, machine learning, and reproducible computational analysis.
 
-**Knowledge and Skills Developed:** Completion of the associated project can develop the ability to integrate quantitative and computational methods, organize a data science workflow, interpret results, and communicate findings. This description does not claim verified completion of an individual capstone project.
+**Knowledge and Skills Addressed:** Studying the capstone materials and undertaking a project can develop the ability to integrate quantitative and computational methods, organize a data science workflow, interpret results, and communicate findings. The study record does not, by itself, establish completion of a formally assessed capstone project.
 
 **Reference:** [Harvard Online — Data Science: Capstone](https://harvardonline.harvard.edu/course/data-science-capstone)
 
 ### Inventory Summary
 
-| Metric | Count |
+| Metric | Value |
 |---|---:|
 | Independent studies recorded | 9 |
 | Entries with one reference | 9 |
@@ -590,7 +593,7 @@ The **Knowledge and Skills Developed** sections describe outcomes that can resul
 - **Source of dates:** Personal learning records, verified by the author; these are dates of independent study, not dates of certificate issuance.
 - **Learning format:** Independent learning using materials available through the edX free audit track.
 - **Access limitations:** Free audit access may be limited in duration and may not include all assessments.
-- **Learning outcomes:** Potential outcomes of study and exercises, not confirmation of individual grades or assessments.
+- **Learning outcomes:** Topics and competencies addressed by the materials, not confirmation of individual grades or assessments.
 - **Certification:** No verified certificates, academic credit, or award of the Professional Certificate are claimed.
 - **Academic status:** These studies do not imply formal admission to Harvard University.
 - **References:** Nine official Harvard Online course links and two institutional program references.
