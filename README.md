@@ -8,7 +8,7 @@ Data Science • Artificial Intelligence • Operations Research • Mathematica
 - Bachelor of Science in Computer Science
 - Postgraduate Specialization in Data Science
 
-I hold a bachelor's degree in Computer Science and have completed a postgraduate specialization in Data Science. My professional experience encompasses data science, artificial intelligence, operations research, and mathematical optimization. I apply computational and quantitative methods to investigate complex problems and develop solutions that support analysis and decision-making. My academic interests include data science, artificial intelligence, operations research, mathematical optimization, and theory of computation.
+My professional experience encompasses data science, artificial intelligence, operations research, and mathematical optimization. I apply computational and quantitative methods to investigate complex problems and develop solutions that support analysis and decision-making. My academic interests include data science, artificial intelligence, operations research, mathematical optimization, and theory of computation.
 
 ---
 
