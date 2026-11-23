@@ -622,10 +622,10 @@ The **Knowledge and Skills Addressed** sections summarize concepts and competenc
 ## 🌐 Contact and Professional Profiles
 
 [![Email](https://img.shields.io/badge/Email-Contact-2C2D72?style=for-the-badge&logo=yahoo&logoColor=white)](mailto:rafaelperrotta@yahoo.com.br)
-[![Lattes](https://img.shields.io/badge/Lattes-Academic%20CV-2C2D72?style=for-the-badge)](https://lattes.cnpq.br/1853298240757469)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-2C2D72?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-perrotta-36537839b/)
+[![Lattes](https://img.shields.io/badge/Lattes-Academic%20CV-2C2D72?style=for-the-badge)](https://lattes.cnpq.br/1853298240757469)
+[![ORCID](https://img.shields.io/badge/ORCID-Researcher%20ID-2C2D72?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0006-4165-2824)
 [![Credly](https://img.shields.io/badge/Credly-Certifications-2C2D72?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/rafael-perrotta-de-menezes)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Profile-2C2D72?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/rafaelperrotta)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-2C2D72?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5521979814137)
 [![Telegram](https://img.shields.io/badge/Telegram-Contact-2C2D72?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rafaelperrotta)
 
