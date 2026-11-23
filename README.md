@@ -450,22 +450,22 @@ The descriptions summarize the subjects covered by the official course pages. Th
 ## 📚 Independent Studies — HarvardX Data Science
 
 **Recorded period:** January 2024 to September 2026  
-**Institution providing the materials:** HarvardX — Harvard University, through [Harvard Online](https://harvardonline.harvard.edu/program/data-science) and [edX](https://www.edx.org/certificates/professional-certificate/harvardx-data-science)  
+**Institution providing the materials:** Harvard University — HarvardX, through [Harvard Online](https://harvardonline.harvard.edu/program/data-science) and [edX](https://www.edx.org/certificates/professional-certificate/harvardx-data-science)  
 **Reference program:** Data Science Professional Certificate  
 **Learning format:** Independent study using educational materials provided by HarvardX  
 **Fields:** Data Science, Statistics, Probability, R Programming, Data Visualization, Statistical Inference, Predictive Modeling, and Machine Learning
 
 ### Overview
 
-This section documents **9 independent studies** based on educational materials published by **HarvardX** through the edX platform as part of the *Data Science Professional Certificate* program.
+This section documents **9 independent studies** based on educational materials from **HarvardX**, an online learning initiative of Harvard University. The course materials are referenced through Harvard Online and edX and belong to the *Data Science Professional Certificate* series.
 
 The entries are arranged chronologically according to **study dates recorded and confirmed by the author**. These dates refer to independent learning activities, not to certificate issuance or formal academic enrollment at Harvard University.
 
 The curriculum combines statistical theory, computational methods, and practical data analysis using R. Topics include exploratory data analysis, visualization, probability, inference, regression, data wrangling, reproducible workflows, and machine learning.
 
-The **Knowledge and Skills Addressed** sections summarize concepts and competencies covered by the materials, without independently assessing proficiency. They do not imply an individual assessment, grade, or credential issued by HarvardX.
+The **Knowledge and Skills Addressed** sections summarize concepts and competencies covered by the materials, without independently assessing proficiency. They do not imply an individual assessment, grade, or credential issued to the author by HarvardX.
 
-> **Nature of these studies:** These entries document independent learning using HarvardX educational materials, without formal admission to Harvard University, academic credit, certificates issued by HarvardX, or award of the Data Science Professional Certificate. They do not represent verified completion of the referenced courses.
+> **Nature of these studies:** These entries document independent learning using HarvardX educational materials, without formal admission to Harvard University, academic credit, certificates issued to the author by HarvardX, or award of the Data Science Professional Certificate. They do not represent verified completion of the referenced courses.
 
 ### Chronological Record of Studies
 
@@ -610,8 +610,8 @@ The **Knowledge and Skills Addressed** sections summarize concepts and competenc
 - **Source of content:** Official Harvard Online and edX course pages, together with the HarvardX Data Science Professional Certificate program overview.
 - **Source of dates:** Personal learning records, verified by the author; these are dates of independent study, not dates of certificate issuance.
 - **Learning format:** Independent study using educational materials provided by HarvardX.
-- **Learning outcomes:** Topics and competencies addressed by the materials, not confirmation of individual grades or assessments.
-- **Certification:** No certificates were issued by HarvardX. These independent studies did not confer academic credit or the Data Science Professional Certificate.
+- **Learning outcomes:** Topics and competencies addressed by the materials, not confirmation of individual grades, assessments, or formal completion.
+- **Certification:** No certificates were issued to the author for these independent studies. They did not confer academic credit or the Data Science Professional Certificate.
 - **Academic status:** These studies do not imply formal admission to Harvard University.
 - **References:** Nine Harvard Online course links, nine corresponding edX course links, and two institutional program references. Each study is recorded once, despite having two references.
 
