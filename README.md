@@ -8,7 +8,7 @@ Data Science • Artificial Intelligence • Operations Research • Mathematica
 - Bachelor of Science in Computer Science
 - Postgraduate Specialization in Data Science
 
-My professional experience encompasses data science, artificial intelligence, operations research, and mathematical optimization. I apply computational and quantitative methods to investigate complex problems and develop solutions that support analysis and decision-making. My academic interests include data science, artificial intelligence, operations research, mathematical optimization.
+My professional experience encompasses data science, artificial intelligence, operations research, and mathematical optimization. I apply computational and quantitative methods to investigate complex problems and develop solutions that support analysis and decision-making. My academic interests include data science, artificial intelligence, operations research, and mathematical optimization.
 
 ---
 
@@ -623,6 +623,7 @@ The **Knowledge and Skills Addressed** sections summarize concepts and competenc
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-2C2D72?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-perrotta-36537839b/)
 [![Lattes](https://img.shields.io/badge/Lattes-Academic%20CV-2C2D72?style=for-the-badge)](https://lattes.cnpq.br/1853298240757469)
 [![ORCID](https://img.shields.io/badge/ORCID-Researcher%20ID-2C2D72?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0006-4165-2824)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-2C2D72?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RafaelPerrotta)
 [![Credly](https://img.shields.io/badge/Credly-Certifications-2C2D72?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/rafael-perrotta-de-menezes)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-2C2D72?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5521979814137)
 [![Telegram](https://img.shields.io/badge/Telegram-Contact-2C2D72?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rafaelperrotta)
