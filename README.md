@@ -479,7 +479,9 @@ The **Knowledge and Skills Addressed** sections summarize concepts and competenc
 
 **Knowledge and Skills Addressed:** Thorough study and practical exercises can develop basic R programming skills, the ability to manipulate and explore datasets, and familiarity with computational approaches to analytical problems.
 
-**Reference:** [Harvard Online — Data Science: R Basics](https://harvardonline.harvard.edu/course/data-science-r-basics)
+**References:**
+1. [Harvard Online — Data Science: R Basics](https://harvardonline.harvard.edu/course/data-science-r-basics)
+2. [edX — HarvardX: Data Science: R Basics](https://www.edx.org/learn/r-programming/harvard-university-data-science-r-basics)
 
 #### 2. Data Science: Visualization
 
@@ -491,7 +493,9 @@ The **Knowledge and Skills Addressed** sections summarize concepts and competenc
 
 **Knowledge and Skills Addressed:** Comprehensive study can support the creation and interpretation of graphics, the selection of appropriate displays, recognition of visual biases, and communication of analytical findings.
 
-**Reference:** [Harvard Online — Data Science: Visualization](https://harvardonline.harvard.edu/course/data-science-visualization)
+**References:**
+1. [Harvard Online — Data Science: Visualization](https://harvardonline.harvard.edu/course/data-science-visualization)
+2. [edX — HarvardX: Data Science: Visualization](https://www.edx.org/learn/data-visualization/harvard-university-data-science-visualization)
 
 #### 3. Data Science: Probability
 
@@ -503,7 +507,9 @@ The **Knowledge and Skills Addressed** sections summarize concepts and competenc
 
 **Knowledge and Skills Addressed:** Study of the materials and exercises can develop probabilistic reasoning, interpretation of uncertainty, and an understanding of simulation methods and concepts underlying statistical inference.
 
-**Reference:** [Harvard Online — Data Science: Probability](https://harvardonline.harvard.edu/course/data-science-probability)
+**References:**
+1. [Harvard Online — Data Science: Probability](https://harvardonline.harvard.edu/course/data-science-probability)
+2. [edX — HarvardX: Data Science: Probability](https://www.edx.org/learn/probability/harvard-university-data-science-probability)
 
 #### 4. Data Science: Inference and Modeling
 
@@ -515,7 +521,9 @@ The **Knowledge and Skills Addressed** sections summarize concepts and competenc
 
 **Knowledge and Skills Addressed:** Comprehensive study can strengthen interpretation of statistical estimates, understanding of confidence intervals and uncertainty, and critical evaluation of assumptions underlying data-driven conclusions.
 
-**Reference:** [Harvard Online — Data Science: Inference and Modeling](https://harvardonline.harvard.edu/course/data-science-inference-modeling)
+**References:**
+1. [Harvard Online — Data Science: Inference and Modeling](https://harvardonline.harvard.edu/course/data-science-inference-modeling)
+2. [edX — HarvardX: Data Science: Inference and Modeling](https://www.edx.org/learn/data-science/harvard-university-data-science-inference-and-modeling)
 
 #### 5. Data Science: Productivity Tools
 
@@ -527,7 +535,9 @@ The **Knowledge and Skills Addressed** sections summarize concepts and competenc
 
 **Knowledge and Skills Addressed:** Thorough study and practice can improve project organization, source-code version management, documentation, and reproducible analytical workflows.
 
-**Reference:** [Harvard Online — Data Science: Productivity Tools](https://harvardonline.harvard.edu/course/data-science-productivity-tools)
+**References:**
+1. [Harvard Online — Data Science: Productivity Tools](https://harvardonline.harvard.edu/course/data-science-productivity-tools)
+2. [edX — HarvardX: Data Science: Productivity Tools](https://www.edx.org/learn/data-science/harvard-university-data-science-productivity-tools)
 
 #### 6. Data Science: Wrangling
 
@@ -539,7 +549,9 @@ The **Knowledge and Skills Addressed** sections summarize concepts and competenc
 
 **Knowledge and Skills Addressed:** Practical study can develop the ability to identify data-quality issues, transform datasets, and prepare information for visualization, statistical analysis, and machine learning.
 
-**Reference:** [Harvard Online — Data Science: Wrangling](https://harvardonline.harvard.edu/course/data-science-wrangling)
+**References:**
+1. [Harvard Online — Data Science: Wrangling](https://harvardonline.harvard.edu/course/data-science-wrangling)
+2. [edX — HarvardX: Data Science: Wrangling](https://www.edx.org/learn/data-science/harvard-university-data-science-wrangling)
 
 #### 7. Data Science: Linear Regression
 
@@ -551,7 +563,9 @@ The **Knowledge and Skills Addressed** sections summarize concepts and competenc
 
 **Knowledge and Skills Addressed:** Comprehensive study can support formulation and interpretation of regression models, analysis of statistical relationships, and recognition of confounding and model assumptions.
 
-**Reference:** [Harvard Online — Data Science: Linear Regression](https://harvardonline.harvard.edu/course/data-science-linear-regression)
+**References:**
+1. [Harvard Online — Data Science: Linear Regression](https://harvardonline.harvard.edu/course/data-science-linear-regression)
+2. [edX — HarvardX: Data Science: Linear Regression](https://www.edx.org/learn/data-science/harvard-university-data-science-linear-regression)
 
 #### 8. Data Science: Building Machine Learning Models
 
@@ -563,7 +577,9 @@ The **Knowledge and Skills Addressed** sections summarize concepts and competenc
 
 **Knowledge and Skills Addressed:** Study and exercises can build familiarity with machine learning workflows, evaluation of predictive performance, methods to control overfitting, and applications of statistical learning.
 
-**Reference:** [Harvard Online — Data Science: Building Machine Learning Models](https://harvardonline.harvard.edu/course/data-science-machine-learning-models)
+**References:**
+1. [Harvard Online — Data Science: Building Machine Learning Models](https://harvardonline.harvard.edu/course/data-science-machine-learning-models)
+2. [edX — HarvardX: Data Science: Building Machine Learning Models](https://www.edx.org/learn/machine-learning/harvard-university-data-science-machine-learning)
 
 #### 9. Data Science: Capstone
 
@@ -575,27 +591,29 @@ The **Knowledge and Skills Addressed** sections summarize concepts and competenc
 
 **Knowledge and Skills Addressed:** Studying the capstone materials and undertaking a project can develop the ability to integrate quantitative and computational methods, organize a data science workflow, interpret results, and communicate findings. The study record does not, by itself, establish completion of a formally assessed capstone project.
 
-**Reference:** [Harvard Online — Data Science: Capstone](https://harvardonline.harvard.edu/course/data-science-capstone)
+**References:**
+1. [Harvard Online — Data Science: Capstone](https://harvardonline.harvard.edu/course/data-science-capstone)
+2. [edX — HarvardX: Data Science: Capstone](https://www.edx.org/learn/data-science/harvard-university-data-science-capstone)
 
 ### Inventory Summary
 
 | Metric | Value |
 |---|---:|
 | Independent studies recorded | 9 |
-| Entries with one reference | 9 |
-| Entries with two references | 0 |
-| Total course references | 9 |
+| Entries with one reference | 0 |
+| Entries with two references | 9 |
+| Total course references | 18 |
 | Period covered by personal records | 2024–2026 |
 
 ### Scope and Transparency
 
-- **Source of content:** Official Harvard Online course pages and the HarvardX Data Science Professional Certificate overview on edX.
+- **Source of content:** Official Harvard Online and edX course pages, together with the HarvardX Data Science Professional Certificate program overview.
 - **Source of dates:** Personal learning records, verified by the author; these are dates of independent study, not dates of certificate issuance.
 - **Learning format:** Independent study using educational materials provided by HarvardX.
 - **Learning outcomes:** Topics and competencies addressed by the materials, not confirmation of individual grades or assessments.
 - **Certification:** No certificates were issued by HarvardX. These independent studies did not confer academic credit or the Data Science Professional Certificate.
 - **Academic status:** These studies do not imply formal admission to Harvard University.
-- **References:** Nine official Harvard Online course links and two institutional program references.
+- **References:** Nine Harvard Online course links, nine corresponding edX course links, and two institutional program references. Each study is recorded once, despite having two references.
 
 **Institutional sources:** [Harvard Online — Data Science](https://harvardonline.harvard.edu/program/data-science) · [edX — HarvardX Data Science Professional Certificate](https://www.edx.org/certificates/professional-certificate/harvardx-data-science)
 
