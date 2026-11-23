@@ -8,7 +8,7 @@ Data Science • Artificial Intelligence • Operations Research • Mathematica
 - Bachelor of Science in Computer Science
 - Postgraduate Specialization in Data Science
 
-My professional experience encompasses data science, artificial intelligence, operations research, and mathematical optimization. I apply computational and quantitative methods to investigate complex problems and develop solutions that support analysis and decision-making. My academic interests include data science, artificial intelligence, operations research, mathematical optimization, and theory of computation.
+My professional experience encompasses data science, artificial intelligence, operations research, and mathematical optimization. I apply computational and quantitative methods to investigate complex problems and develop solutions that support analysis and decision-making. My academic interests include data science, artificial intelligence, operations research, mathematical optimization.
 
 ---
 
@@ -18,10 +18,8 @@ My professional experience encompasses data science, artificial intelligence, op
 ![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-2C2D72?style=for-the-badge)
 ![Operations Research](https://img.shields.io/badge/Operations%20Research-2C2D72?style=for-the-badge)
 ![Mathematical Optimization](https://img.shields.io/badge/Mathematical%20Optimization-2C2D72?style=for-the-badge)
-![Linear Algebra](https://img.shields.io/badge/Linear%20Algebra-2C2D72?style=for-the-badge)
-![Mathematical Logic](https://img.shields.io/badge/Mathematical%20Logic-2C2D72?style=for-the-badge)
-![Graph Theory](https://img.shields.io/badge/Graph%20Theory-2C2D72?style=for-the-badge)
-![Theory of Computation](https://img.shields.io/badge/Theory%20of%20Computation-2C2D72?style=for-the-badge)
+![Heuristics](https://img.shields.io/badge/Heuristics-2C2D72?style=for-the-badge)
+![Metaheuristics](https://img.shields.io/badge/Metaheuristics-2C2D72?style=for-the-badge)
 ![Quantum Computing](https://img.shields.io/badge/Quantum%20Computing-2C2D72?style=for-the-badge)
 ![Meteorology](https://img.shields.io/badge/Meteorology-2C2D72?style=for-the-badge)
 
