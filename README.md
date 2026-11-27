@@ -21,7 +21,6 @@ My professional experience encompasses data science, artificial intelligence, op
 ![Heuristics](https://img.shields.io/badge/Heuristics-2C2D72?style=for-the-badge)
 ![Metaheuristics](https://img.shields.io/badge/Metaheuristics-2C2D72?style=for-the-badge)
 ![Quantum Computing](https://img.shields.io/badge/Quantum%20Computing-2C2D72?style=for-the-badge)
-![Meteorology](https://img.shields.io/badge/Meteorology-2C2D72?style=for-the-badge)
 
 ---
 
