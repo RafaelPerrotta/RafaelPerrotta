@@ -26,19 +26,30 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ## 💻 Programming Languages and Scientific Computing
 
+### Scientific and Data Programming Languages
+
 ![Python](https://img.shields.io/badge/Python-2C2D72?style=for-the-badge&logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-2C2D72?style=for-the-badge&logo=r&logoColor=white)
 ![Julia](https://img.shields.io/badge/Julia-2C2D72?style=for-the-badge&logo=julia&logoColor=white)
+![Fortran](https://img.shields.io/badge/Fortran-2C2D72?style=for-the-badge&logo=fortran&logoColor=white)
+
+### Numerical Computing Languages and Environments
+
 ![MATLAB](https://img.shields.io/badge/MATLAB-2C2D72?style=for-the-badge)
 ![GNU Octave](https://img.shields.io/badge/GNU%20Octave-2C2D72?style=for-the-badge)
 ![Scilab](https://img.shields.io/badge/Scilab-2C2D72?style=for-the-badge)
+
+### General-Purpose and Other Programming Languages
+
 ![C](https://img.shields.io/badge/C-2C2D72?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-2C2D72?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-2C2D72?style=for-the-badge&logo=openjdk&logoColor=white)
-![Fortran](https://img.shields.io/badge/Fortran-2C2D72?style=for-the-badge&logo=fortran&logoColor=white)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
 ![Haskell](https://img.shields.io/badge/Haskell-2C2D72?style=for-the-badge&logo=haskell&logoColor=white)
 ![Prolog](https://img.shields.io/badge/Prolog-2C2D72?style=for-the-badge)
+
+### Assembly and Shell Scripting
+
 ![Assembly 65C816](https://img.shields.io/badge/Assembly%2065C816-2C2D72?style=for-the-badge)
 ![Bash](https://img.shields.io/badge/Bash-2C2D72?style=for-the-badge&logo=gnubash&logoColor=white)
 
@@ -97,18 +108,29 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ![SparkR](https://img.shields.io/badge/SparkR-2C2D72?style=for-the-badge)
 
-### Platforms and Data Engineering Tools
+### Distributed Processing Platforms
 
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-2C2D72?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-2C2D72?style=for-the-badge)
+
+### Workflow Orchestration Tools
+
 ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-2C2D72?style=for-the-badge&logo=apacheairflow&logoColor=white)
+
+### Data Transformation Tools
+
 ![dbt](https://img.shields.io/badge/dbt-2C2D72?style=for-the-badge)
 
 ---
 
 ## 🗄️ Database Technologies
 
+### Query Languages
+
 ![SQL](https://img.shields.io/badge/SQL-2C2D72?style=for-the-badge)
+
+### Database Management Systems
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2C2D72?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-2C2D72?style=for-the-badge&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-2C2D72?style=for-the-badge&logo=mariadb&logoColor=white)
@@ -143,7 +165,7 @@ My professional experience encompasses data science, artificial intelligence, op
 ![e1071](https://img.shields.io/badge/e1071-2C2D72?style=for-the-badge)
 ![yardstick](https://img.shields.io/badge/yardstick-2C2D72?style=for-the-badge)
 
-### Cross-Language Libraries and Tools
+### Cross-Language Tools
 
 ![XGBoost](https://img.shields.io/badge/XGBoost-2C2D72?style=for-the-badge)
 ![LightGBM](https://img.shields.io/badge/LightGBM-2C2D72?style=for-the-badge)
@@ -158,7 +180,7 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ## 🧠 Deep Learning Frameworks and Inference
 
-### Python Libraries and Frameworks
+### Python Libraries
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-2C2D72?style=for-the-badge&logo=pytorch&logoColor=white)
 ![JAX](https://img.shields.io/badge/JAX-2C2D72?style=for-the-badge)
@@ -172,7 +194,7 @@ My professional experience encompasses data science, artificial intelligence, op
 ![keras3](https://img.shields.io/badge/keras3-2C2D72?style=for-the-badge)
 ![luz](https://img.shields.io/badge/luz-2C2D72?style=for-the-badge)
 
-### Cross-Language Frameworks and Inference Tools
+### Cross-Language Tools
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2C2D72?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-2C2D72?style=for-the-badge&logo=keras&logoColor=white)
@@ -182,7 +204,7 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ## 💬 Generative AI, NLP and LLM Frameworks
 
-### Python Libraries and Frameworks
+### Python Libraries
 
 ![LangChain](https://img.shields.io/badge/LangChain-2C2D72?style=for-the-badge)
 ![Transformers](https://img.shields.io/badge/Transformers-2C2D72?style=for-the-badge)
@@ -197,7 +219,7 @@ My professional experience encompasses data science, artificial intelligence, op
 ![quanteda](https://img.shields.io/badge/quanteda-2C2D72?style=for-the-badge)
 ![text2vec](https://img.shields.io/badge/text2vec-2C2D72?style=for-the-badge)
 
-### Cross-Language Ecosystems
+### Cross-Language Tools
 
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-2C2D72?style=for-the-badge&logo=huggingface&logoColor=white)
 
@@ -221,7 +243,7 @@ My professional experience encompasses data science, artificial intelligence, op
 ![Rglpk](https://img.shields.io/badge/Rglpk-2C2D72?style=for-the-badge)
 ![Rsymphony](https://img.shields.io/badge/Rsymphony-2C2D72?style=for-the-badge)
 
-### Cross-Language Optimization Tools
+### Cross-Language Tools
 
 ![Google OR-Tools](https://img.shields.io/badge/Google%20OR--Tools-2C2D72?style=for-the-badge&logo=google&logoColor=white)
 
@@ -319,13 +341,10 @@ My professional experience encompasses data science, artificial intelligence, op
 ---
 ## 🧩 Programming Paradigms and Approaches
 
-### Imperative and Structured Programming
+### Imperative Programming
 
 ![Structured Programming](https://img.shields.io/badge/Structured%20Programming-2C2D72?style=for-the-badge)
 ![Procedural Programming](https://img.shields.io/badge/Procedural%20Programming-2C2D72?style=for-the-badge)
-
-### Object-Oriented Programming
-
 ![Object-Oriented Programming](https://img.shields.io/badge/Object--Oriented%20Programming-2C2D72?style=for-the-badge)
 
 ### Declarative Programming
@@ -345,13 +364,18 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ## 🧱 Software Modeling and Diagramming
 
+### Modeling and Diagramming Languages
+
 ![Unified Modeling Language](https://img.shields.io/badge/Unified%20Modeling%20Language%20%28UML%29-2C2D72?style=for-the-badge)
+![Mermaid](https://img.shields.io/badge/Mermaid-2C2D72?style=for-the-badge)
+
+### Modeling and Diagramming Tools
+
 ![Enterprise Architect](https://img.shields.io/badge/Enterprise%20Architect-2C2D72?style=for-the-badge)
 ![Visual Paradigm](https://img.shields.io/badge/Visual%20Paradigm-2C2D72?style=for-the-badge)
 ![StarUML](https://img.shields.io/badge/StarUML-2C2D72?style=for-the-badge)
 ![Astah](https://img.shields.io/badge/Astah-2C2D72?style=for-the-badge)
 ![Lucidchart](https://img.shields.io/badge/Lucidchart-2C2D72?style=for-the-badge)
-![Mermaid](https://img.shields.io/badge/Mermaid-2C2D72?style=for-the-badge)
 
 ---
 
@@ -391,11 +415,16 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ## 📅 Project Management Platforms and Practices
 
+### Project Management and Collaboration Platforms
+
 ![Jira](https://img.shields.io/badge/Jira-2C2D72?style=for-the-badge&logo=jira&logoColor=white)
 ![GitHub Projects](https://img.shields.io/badge/GitHub%20Projects-2C2D72?style=for-the-badge&logo=github&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-2C2D72?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Monday.com](https://img.shields.io/badge/Monday.com-2C2D72?style=for-the-badge)
 ![Microsoft Project](https://img.shields.io/badge/Microsoft%20Project-2C2D72?style=for-the-badge)
+
+### Project Management Knowledge and Practices
+
 ![PMBOK](https://img.shields.io/badge/PMBOK-2C2D72?style=for-the-badge)
 
 ---
