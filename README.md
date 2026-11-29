@@ -283,6 +283,10 @@ My professional experience encompasses data science, artificial intelligence, op
 ![HiGHS](https://img.shields.io/badge/HiGHS-2C2D72?style=for-the-badge)
 ![GLPK](https://img.shields.io/badge/GLPK-2C2D72?style=for-the-badge)
 ![lp_solve](https://img.shields.io/badge/lp__solve-2C2D72?style=for-the-badge)
+![CBC](https://img.shields.io/badge/CBC-2C2D72?style=for-the-badge)
+![Coin-OR Clp](https://img.shields.io/badge/Coin--OR%20Clp-2C2D72?style=for-the-badge)
+![COPT](https://img.shields.io/badge/COPT-2C2D72?style=for-the-badge)
+![MOSEK](https://img.shields.io/badge/MOSEK-2C2D72?style=for-the-badge)
 
 ---
 
