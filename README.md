@@ -210,6 +210,16 @@ My professional experience encompasses data science, artificial intelligence, op
 ![Pyomo](https://img.shields.io/badge/Pyomo-2C2D72?style=for-the-badge)
 ![PuLP](https://img.shields.io/badge/PuLP-2C2D72?style=for-the-badge)
 ![CVXPY](https://img.shields.io/badge/CVXPY-2C2D72?style=for-the-badge)
+![Python-MIP](https://img.shields.io/badge/Python--MIP-2C2D72?style=for-the-badge)
+![PySCIPOpt](https://img.shields.io/badge/PySCIPOpt-2C2D72?style=for-the-badge)
+
+### R Packages
+
+![ompr](https://img.shields.io/badge/ompr-2C2D72?style=for-the-badge)
+![ROI](https://img.shields.io/badge/ROI-2C2D72?style=for-the-badge)
+![lpSolve](https://img.shields.io/badge/lpSolve-2C2D72?style=for-the-badge)
+![Rglpk](https://img.shields.io/badge/Rglpk-2C2D72?style=for-the-badge)
+![Rsymphony](https://img.shields.io/badge/Rsymphony-2C2D72?style=for-the-badge)
 
 ### Cross-Language Optimization Tools
 
@@ -227,6 +237,18 @@ My professional experience encompasses data science, artificial intelligence, op
 ### Python Libraries
 
 ![SciPy Optimize](https://img.shields.io/badge/SciPy%20Optimize-2C2D72?style=for-the-badge)
+![NLopt](https://img.shields.io/badge/NLopt-2C2D72?style=for-the-badge)
+![GEKKO](https://img.shields.io/badge/GEKKO-2C2D72?style=for-the-badge)
+![CVXOPT](https://img.shields.io/badge/CVXOPT-2C2D72?style=for-the-badge)
+![qpsolvers](https://img.shields.io/badge/qpsolvers-2C2D72?style=for-the-badge)
+
+### R Packages
+
+![optimx](https://img.shields.io/badge/optimx-2C2D72?style=for-the-badge)
+![nloptr](https://img.shields.io/badge/nloptr-2C2D72?style=for-the-badge)
+![Rsolnp](https://img.shields.io/badge/Rsolnp-2C2D72?style=for-the-badge)
+![quadprog](https://img.shields.io/badge/quadprog-2C2D72?style=for-the-badge)
+![osqp](https://img.shields.io/badge/osqp-2C2D72?style=for-the-badge)
 
 ---
 
@@ -235,6 +257,20 @@ My professional experience encompasses data science, artificial intelligence, op
 ### Python Libraries
 
 ![pymoo](https://img.shields.io/badge/pymoo-2C2D72?style=for-the-badge)
+![DEAP](https://img.shields.io/badge/DEAP-2C2D72?style=for-the-badge)
+![PyGAD](https://img.shields.io/badge/PyGAD-2C2D72?style=for-the-badge)
+![MEALPY](https://img.shields.io/badge/MEALPY-2C2D72?style=for-the-badge)
+![Niapy](https://img.shields.io/badge/Niapy-2C2D72?style=for-the-badge)
+
+### R Packages
+
+![GA](https://img.shields.io/badge/GA-2C2D72?style=for-the-badge)
+![DEoptim](https://img.shields.io/badge/DEoptim-2C2D72?style=for-the-badge)
+![GenSA](https://img.shields.io/badge/GenSA-2C2D72?style=for-the-badge)
+![mco](https://img.shields.io/badge/mco-2C2D72?style=for-the-badge)
+![rmoo](https://img.shields.io/badge/rmoo-2C2D72?style=for-the-badge)
+![pso](https://img.shields.io/badge/pso-2C2D72?style=for-the-badge)
+![NMOF](https://img.shields.io/badge/NMOF-2C2D72?style=for-the-badge)
 
 ---
 
