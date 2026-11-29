@@ -301,23 +301,31 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ## ⚛️ Quantum Computing Frameworks and Platforms
 
+### Python Libraries
+
 ![Qiskit](https://img.shields.io/badge/Qiskit-2C2D72?style=for-the-badge&logo=qiskit&logoColor=white)
 ![Cirq](https://img.shields.io/badge/Cirq-2C2D72?style=for-the-badge&logo=google&logoColor=white)
 ![PennyLane](https://img.shields.io/badge/PennyLane-2C2D72?style=for-the-badge)
 ![QuTiP](https://img.shields.io/badge/QuTiP-2C2D72?style=for-the-badge)
-![Amazon Braket](https://img.shields.io/badge/Amazon%20Braket-2C2D72?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![D-Wave Ocean](https://img.shields.io/badge/D--Wave%20Ocean-2C2D72?style=for-the-badge)
+![pyQuil](https://img.shields.io/badge/pyQuil-2C2D72?style=for-the-badge)
+
+### Quantum Computing Platforms
+
+![Amazon Braket](https://img.shields.io/badge/Amazon%20Braket-2C2D72?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Quantum Inspire](https://img.shields.io/badge/Quantum%20Inspire-2C2D72?style=for-the-badge)
-![Rigetti Forest and pyQuil](https://img.shields.io/badge/Rigetti%20Forest%20and%20pyQuil-2C2D72?style=for-the-badge)
+![Rigetti Quantum Cloud Services (QCS)](https://img.shields.io/badge/Rigetti%20Quantum%20Cloud%20Services%20%28QCS%29-2C2D72?style=for-the-badge)
 
 ---
-
 ## 🧩 Programming Paradigms and Approaches
 
-### Imperative Programming
+### Imperative and Structured Programming
 
 ![Structured Programming](https://img.shields.io/badge/Structured%20Programming-2C2D72?style=for-the-badge)
 ![Procedural Programming](https://img.shields.io/badge/Procedural%20Programming-2C2D72?style=for-the-badge)
+
+### Object-Oriented Programming
+
 ![Object-Oriented Programming](https://img.shields.io/badge/Object--Oriented%20Programming-2C2D72?style=for-the-badge)
 
 ### Declarative Programming
@@ -325,7 +333,7 @@ My professional experience encompasses data science, artificial intelligence, op
 ![Functional Programming](https://img.shields.io/badge/Functional%20Programming-2C2D72?style=for-the-badge)
 ![Logic Programming](https://img.shields.io/badge/Logic%20Programming-2C2D72?style=for-the-badge)
 
-### Generic Programming
+### Generic Programming Techniques
 
 ![Generic Programming](https://img.shields.io/badge/Generic%20Programming-2C2D72?style=for-the-badge)
 
@@ -349,24 +357,35 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ## 🛠️ Development Platforms and Environments
 
+### Integrated Development Environments and Code Editors
+
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-2C2D72?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/PyCharm-2C2D72?style=for-the-badge&logo=pycharm&logoColor=white)
 ![Spyder IDE](https://img.shields.io/badge/Spyder%20IDE-2C2D72?style=for-the-badge&logo=spyderide&logoColor=white)
 ![RStudio IDE](https://img.shields.io/badge/RStudio%20IDE-2C2D72?style=for-the-badge&logo=rstudioide&logoColor=white)
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-2C2D72?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-2C2D72?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-2C2D72?style=for-the-badge&logo=anaconda&logoColor=white)
-![Git](https://img.shields.io/badge/Git-2C2D72?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-2C2D72?style=for-the-badge&logo=github&logoColor=white)
 ![Eclipse IDE](https://img.shields.io/badge/Eclipse%20IDE-2C2D72?style=for-the-badge&logo=eclipseide&logoColor=white)
 ![Apache NetBeans](https://img.shields.io/badge/Apache%20NetBeans-2C2D72?style=for-the-badge&logo=apachenetbeanside&logoColor=white)
 ![Code::Blocks](https://img.shields.io/badge/Code%3A%3ABlocks-2C2D72?style=for-the-badge)
 ![Embarcadero](https://img.shields.io/badge/Embarcadero-2C2D72?style=for-the-badge&logo=embarcadero&logoColor=white)
 ![SWI-Prolog](https://img.shields.io/badge/SWI--Prolog-2C2D72?style=for-the-badge)
 ![Simply Fortran](https://img.shields.io/badge/Simply%20Fortran-2C2D72?style=for-the-badge)
+![SNES-IDE](https://img.shields.io/badge/SNES--IDE-2C2D72?style=for-the-badge)
+
+### Interactive Computing and Scientific Environments
+
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-2C2D72?style=for-the-badge&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-2C2D72?style=for-the-badge&logo=googlecolab&logoColor=white)
+![Anaconda](https://img.shields.io/badge/Anaconda-2C2D72?style=for-the-badge&logo=anaconda&logoColor=white)
+
+### Embedded Development Tools
+
 ![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-2C2D72?style=for-the-badge&logo=arduino&logoColor=white)
 ![PlatformIO](https://img.shields.io/badge/PlatformIO-2C2D72?style=for-the-badge&logo=platformio&logoColor=white)
-![SNES-IDE](https://img.shields.io/badge/SNES--IDE-2C2D72?style=for-the-badge)
+
+### Version Control and Collaboration
+
+![Git](https://img.shields.io/badge/Git-2C2D72?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-2C2D72?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
