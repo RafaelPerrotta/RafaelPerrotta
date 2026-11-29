@@ -57,6 +57,8 @@ My professional experience encompasses data science, artificial intelligence, op
 ![statsmodels](https://img.shields.io/badge/statsmodels-2C2D72?style=for-the-badge)
 ![SymPy](https://img.shields.io/badge/SymPy-2C2D72?style=for-the-badge)
 ![NetworkX](https://img.shields.io/badge/NetworkX-2C2D72?style=for-the-badge)
+![PyArrow](https://img.shields.io/badge/PyArrow-2C2D72?style=for-the-badge)
+![GeoPandas](https://img.shields.io/badge/GeoPandas-2C2D72?style=for-the-badge)
 
 ### R Packages
 
@@ -67,6 +69,9 @@ My professional experience encompasses data science, artificial intelligence, op
 ![forecast](https://img.shields.io/badge/forecast-2C2D72?style=for-the-badge)
 ![readr](https://img.shields.io/badge/readr-2C2D72?style=for-the-badge)
 ![purrr](https://img.shields.io/badge/purrr-2C2D72?style=for-the-badge)
+![lubridate](https://img.shields.io/badge/lubridate-2C2D72?style=for-the-badge)
+![stringr](https://img.shields.io/badge/stringr-2C2D72?style=for-the-badge)
+![arrow](https://img.shields.io/badge/arrow-2C2D72?style=for-the-badge)
 
 ### Cross-Language Tools
 
@@ -122,6 +127,8 @@ My professional experience encompasses data science, artificial intelligence, op
 ![Optuna](https://img.shields.io/badge/Optuna-2C2D72?style=for-the-badge)
 ![SHAP](https://img.shields.io/badge/SHAP-2C2D72?style=for-the-badge)
 ![imbalanced-learn](https://img.shields.io/badge/imbalanced--learn-2C2D72?style=for-the-badge)
+![Boruta](https://img.shields.io/badge/Boruta-2C2D72?style=for-the-badge)
+![category_encoders](https://img.shields.io/badge/category_encoders-2C2D72?style=for-the-badge)
 
 ### R Packages
 
@@ -132,6 +139,9 @@ My professional experience encompasses data science, artificial intelligence, op
 ![glmnet](https://img.shields.io/badge/glmnet-2C2D72?style=for-the-badge)
 ![DALEX](https://img.shields.io/badge/DALEX-2C2D72?style=for-the-badge)
 ![iml](https://img.shields.io/badge/iml-2C2D72?style=for-the-badge)
+![randomForest](https://img.shields.io/badge/randomForest-2C2D72?style=for-the-badge)
+![e1071](https://img.shields.io/badge/e1071-2C2D72?style=for-the-badge)
+![yardstick](https://img.shields.io/badge/yardstick-2C2D72?style=for-the-badge)
 
 ### Cross-Language Libraries and Tools
 
@@ -153,11 +163,14 @@ My professional experience encompasses data science, artificial intelligence, op
 ![PyTorch](https://img.shields.io/badge/PyTorch-2C2D72?style=for-the-badge&logo=pytorch&logoColor=white)
 ![JAX](https://img.shields.io/badge/JAX-2C2D72?style=for-the-badge)
 ![PyTorch Lightning](https://img.shields.io/badge/PyTorch%20Lightning-2C2D72?style=for-the-badge)
+![Flax](https://img.shields.io/badge/Flax-2C2D72?style=for-the-badge)
+![Haiku](https://img.shields.io/badge/Haiku-2C2D72?style=for-the-badge)
 
 ### R Packages
 
 ![torch](https://img.shields.io/badge/torch-2C2D72?style=for-the-badge)
 ![keras3](https://img.shields.io/badge/keras3-2C2D72?style=for-the-badge)
+![luz](https://img.shields.io/badge/luz-2C2D72?style=for-the-badge)
 
 ### Cross-Language Frameworks and Inference Tools
 
