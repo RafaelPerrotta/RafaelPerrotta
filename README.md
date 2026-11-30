@@ -14,12 +14,12 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ## 🔬 Areas of Interest
 
-![Data Science](https://img.shields.io/badge/Data%20Science-2C2D72?style=for-the-badge)
 ![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-2C2D72?style=for-the-badge)
-![Operations Research](https://img.shields.io/badge/Operations%20Research-2C2D72?style=for-the-badge)
-![Mathematical Optimization](https://img.shields.io/badge/Mathematical%20Optimization-2C2D72?style=for-the-badge)
+![Data Science](https://img.shields.io/badge/Data%20Science-2C2D72?style=for-the-badge)
 ![Heuristics](https://img.shields.io/badge/Heuristics-2C2D72?style=for-the-badge)
+![Mathematical Optimization](https://img.shields.io/badge/Mathematical%20Optimization-2C2D72?style=for-the-badge)
 ![Metaheuristics](https://img.shields.io/badge/Metaheuristics-2C2D72?style=for-the-badge)
+![Operations Research](https://img.shields.io/badge/Operations%20Research-2C2D72?style=for-the-badge)
 ![Quantum Computing](https://img.shields.io/badge/Quantum%20Computing-2C2D72?style=for-the-badge)
 
 ---
@@ -28,24 +28,24 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ### Scientific and Data Programming Languages
 
+![Fortran](https://img.shields.io/badge/Fortran-2C2D72?style=for-the-badge&logo=fortran&logoColor=white)
+![Julia](https://img.shields.io/badge/Julia-2C2D72?style=for-the-badge&logo=julia&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-2C2D72?style=for-the-badge&logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-2C2D72?style=for-the-badge&logo=r&logoColor=white)
-![Julia](https://img.shields.io/badge/Julia-2C2D72?style=for-the-badge&logo=julia&logoColor=white)
-![Fortran](https://img.shields.io/badge/Fortran-2C2D72?style=for-the-badge&logo=fortran&logoColor=white)
 
 ### Numerical Computing Languages and Environments
 
-![MATLAB](https://img.shields.io/badge/MATLAB-2C2D72?style=for-the-badge)
 ![GNU Octave](https://img.shields.io/badge/GNU%20Octave-2C2D72?style=for-the-badge)
+![MATLAB](https://img.shields.io/badge/MATLAB-2C2D72?style=for-the-badge)
 ![Scilab](https://img.shields.io/badge/Scilab-2C2D72?style=for-the-badge)
 
 ### General-Purpose and Other Programming Languages
 
 ![C](https://img.shields.io/badge/C-2C2D72?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-2C2D72?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Haskell](https://img.shields.io/badge/Haskell-2C2D72?style=for-the-badge&logo=haskell&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-2C2D72?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![Haskell](https://img.shields.io/badge/Haskell-2C2D72?style=for-the-badge&logo=haskell&logoColor=white)
 ![Prolog](https://img.shields.io/badge/Prolog-2C2D72?style=for-the-badge)
 
 ### Assembly and Shell Scripting
@@ -59,30 +59,30 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ### Python Libraries
 
+![GeoPandas](https://img.shields.io/badge/GeoPandas-2C2D72?style=for-the-badge)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-2C2D72?style=for-the-badge&logo=matplotlib&logoColor=white)
+![NetworkX](https://img.shields.io/badge/NetworkX-2C2D72?style=for-the-badge)
 ![NumPy](https://img.shields.io/badge/NumPy-2C2D72?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white)
 ![Polars](https://img.shields.io/badge/Polars-2C2D72?style=for-the-badge)
+![PyArrow](https://img.shields.io/badge/PyArrow-2C2D72?style=for-the-badge)
 ![SciPy](https://img.shields.io/badge/SciPy-2C2D72?style=for-the-badge&logo=scipy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-2C2D72?style=for-the-badge&logo=matplotlib&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-2C2D72?style=for-the-badge)
 ![statsmodels](https://img.shields.io/badge/statsmodels-2C2D72?style=for-the-badge)
 ![SymPy](https://img.shields.io/badge/SymPy-2C2D72?style=for-the-badge)
-![NetworkX](https://img.shields.io/badge/NetworkX-2C2D72?style=for-the-badge)
-![PyArrow](https://img.shields.io/badge/PyArrow-2C2D72?style=for-the-badge)
-![GeoPandas](https://img.shields.io/badge/GeoPandas-2C2D72?style=for-the-badge)
 
 ### R Packages
 
-![dplyr](https://img.shields.io/badge/dplyr-2C2D72?style=for-the-badge)
-![tidyr](https://img.shields.io/badge/tidyr-2C2D72?style=for-the-badge)
-![data.table](https://img.shields.io/badge/data.table-2C2D72?style=for-the-badge)
-![ggplot2](https://img.shields.io/badge/ggplot2-2C2D72?style=for-the-badge)
-![forecast](https://img.shields.io/badge/forecast-2C2D72?style=for-the-badge)
-![readr](https://img.shields.io/badge/readr-2C2D72?style=for-the-badge)
-![purrr](https://img.shields.io/badge/purrr-2C2D72?style=for-the-badge)
-![lubridate](https://img.shields.io/badge/lubridate-2C2D72?style=for-the-badge)
-![stringr](https://img.shields.io/badge/stringr-2C2D72?style=for-the-badge)
 ![arrow](https://img.shields.io/badge/arrow-2C2D72?style=for-the-badge)
+![data.table](https://img.shields.io/badge/data.table-2C2D72?style=for-the-badge)
+![dplyr](https://img.shields.io/badge/dplyr-2C2D72?style=for-the-badge)
+![forecast](https://img.shields.io/badge/forecast-2C2D72?style=for-the-badge)
+![ggplot2](https://img.shields.io/badge/ggplot2-2C2D72?style=for-the-badge)
+![lubridate](https://img.shields.io/badge/lubridate-2C2D72?style=for-the-badge)
+![purrr](https://img.shields.io/badge/purrr-2C2D72?style=for-the-badge)
+![readr](https://img.shields.io/badge/readr-2C2D72?style=for-the-badge)
+![stringr](https://img.shields.io/badge/stringr-2C2D72?style=for-the-badge)
+![tidyr](https://img.shields.io/badge/tidyr-2C2D72?style=for-the-badge)
 
 ### Cross-Language Tools
 
@@ -92,9 +92,9 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ## 📈 Business Intelligence and Analytics Tools
 
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-2C2D72?style=for-the-badge&logo=looker&logoColor=white)
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-2C2D72?style=for-the-badge)
 ![Microsoft Power BI](https://img.shields.io/badge/Microsoft%20Power%20BI-2C2D72?style=for-the-badge)
-![Looker Studio](https://img.shields.io/badge/Looker%20Studio-2C2D72?style=for-the-badge&logo=looker&logoColor=white)
 
 ---
 
@@ -131,13 +131,13 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ### Database Management Systems
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2C2D72?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-2C2D72?style=for-the-badge&logo=mysql&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-2C2D72?style=for-the-badge)
 ![MariaDB](https://img.shields.io/badge/MariaDB-2C2D72?style=for-the-badge&logo=mariadb&logoColor=white)
 ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-2C2D72?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-2C2D72?style=for-the-badge&logo=mysql&logoColor=white)
 ![Oracle Database](https://img.shields.io/badge/Oracle%20Database-2C2D72?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2C2D72?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-2C2D72?style=for-the-badge&logo=sqlite&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-2C2D72?style=for-the-badge)
 
 ---
 
@@ -145,32 +145,32 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ### Python Libraries
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-2C2D72?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Optuna](https://img.shields.io/badge/Optuna-2C2D72?style=for-the-badge)
-![SHAP](https://img.shields.io/badge/SHAP-2C2D72?style=for-the-badge)
-![imbalanced-learn](https://img.shields.io/badge/imbalanced--learn-2C2D72?style=for-the-badge)
 ![Boruta](https://img.shields.io/badge/Boruta-2C2D72?style=for-the-badge)
 ![category_encoders](https://img.shields.io/badge/category_encoders-2C2D72?style=for-the-badge)
+![imbalanced-learn](https://img.shields.io/badge/imbalanced--learn-2C2D72?style=for-the-badge)
+![Optuna](https://img.shields.io/badge/Optuna-2C2D72?style=for-the-badge)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-2C2D72?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-2C2D72?style=for-the-badge)
 
 ### R Packages
 
-![tidymodels](https://img.shields.io/badge/tidymodels-2C2D72?style=for-the-badge)
 ![caret](https://img.shields.io/badge/caret-2C2D72?style=for-the-badge)
-![mlr3](https://img.shields.io/badge/mlr3-2C2D72?style=for-the-badge)
-![ranger](https://img.shields.io/badge/ranger-2C2D72?style=for-the-badge)
-![glmnet](https://img.shields.io/badge/glmnet-2C2D72?style=for-the-badge)
 ![DALEX](https://img.shields.io/badge/DALEX-2C2D72?style=for-the-badge)
-![iml](https://img.shields.io/badge/iml-2C2D72?style=for-the-badge)
-![randomForest](https://img.shields.io/badge/randomForest-2C2D72?style=for-the-badge)
 ![e1071](https://img.shields.io/badge/e1071-2C2D72?style=for-the-badge)
+![glmnet](https://img.shields.io/badge/glmnet-2C2D72?style=for-the-badge)
+![iml](https://img.shields.io/badge/iml-2C2D72?style=for-the-badge)
+![mlr3](https://img.shields.io/badge/mlr3-2C2D72?style=for-the-badge)
+![randomForest](https://img.shields.io/badge/randomForest-2C2D72?style=for-the-badge)
+![ranger](https://img.shields.io/badge/ranger-2C2D72?style=for-the-badge)
+![tidymodels](https://img.shields.io/badge/tidymodels-2C2D72?style=for-the-badge)
 ![yardstick](https://img.shields.io/badge/yardstick-2C2D72?style=for-the-badge)
 
 ### Cross-Language Tools
 
-![XGBoost](https://img.shields.io/badge/XGBoost-2C2D72?style=for-the-badge)
-![LightGBM](https://img.shields.io/badge/LightGBM-2C2D72?style=for-the-badge)
 ![CatBoost](https://img.shields.io/badge/CatBoost-2C2D72?style=for-the-badge)
+![LightGBM](https://img.shields.io/badge/LightGBM-2C2D72?style=for-the-badge)
 ![MLflow](https://img.shields.io/badge/MLflow-2C2D72?style=for-the-badge)
+![XGBoost](https://img.shields.io/badge/XGBoost-2C2D72?style=for-the-badge)
 
 ### Other Machine Learning Tools
 
@@ -182,23 +182,23 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ### Python Libraries
 
-![PyTorch](https://img.shields.io/badge/PyTorch-2C2D72?style=for-the-badge&logo=pytorch&logoColor=white)
-![JAX](https://img.shields.io/badge/JAX-2C2D72?style=for-the-badge)
-![PyTorch Lightning](https://img.shields.io/badge/PyTorch%20Lightning-2C2D72?style=for-the-badge)
 ![Flax](https://img.shields.io/badge/Flax-2C2D72?style=for-the-badge)
 ![Haiku](https://img.shields.io/badge/Haiku-2C2D72?style=for-the-badge)
+![JAX](https://img.shields.io/badge/JAX-2C2D72?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-2C2D72?style=for-the-badge&logo=pytorch&logoColor=white)
+![PyTorch Lightning](https://img.shields.io/badge/PyTorch%20Lightning-2C2D72?style=for-the-badge)
 
 ### R Packages
 
-![torch](https://img.shields.io/badge/torch-2C2D72?style=for-the-badge)
 ![keras3](https://img.shields.io/badge/keras3-2C2D72?style=for-the-badge)
 ![luz](https://img.shields.io/badge/luz-2C2D72?style=for-the-badge)
+![torch](https://img.shields.io/badge/torch-2C2D72?style=for-the-badge)
 
 ### Cross-Language Tools
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-2C2D72?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-2C2D72?style=for-the-badge&logo=keras&logoColor=white)
 ![OpenVINO](https://img.shields.io/badge/OpenVINO-2C2D72?style=for-the-badge&logo=intel&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-2C2D72?style=for-the-badge&logo=tensorflow&logoColor=white)
 
 ---
 
@@ -207,12 +207,12 @@ My professional experience encompasses data science, artificial intelligence, op
 ### Python Libraries
 
 ![LangChain](https://img.shields.io/badge/LangChain-2C2D72?style=for-the-badge)
-![Transformers](https://img.shields.io/badge/Transformers-2C2D72?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-2C2D72?style=for-the-badge)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-2C2D72?style=for-the-badge)
+![NLTK](https://img.shields.io/badge/NLTK-2C2D72?style=for-the-badge)
 ![sentence-transformers](https://img.shields.io/badge/sentence--transformers-2C2D72?style=for-the-badge)
 ![spaCy](https://img.shields.io/badge/spaCy-2C2D72?style=for-the-badge)
-![NLTK](https://img.shields.io/badge/NLTK-2C2D72?style=for-the-badge)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-2C2D72?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-2C2D72?style=for-the-badge)
+![Transformers](https://img.shields.io/badge/Transformers-2C2D72?style=for-the-badge)
 
 ### R Packages
 
@@ -229,18 +229,18 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ### Python Libraries
 
-![Pyomo](https://img.shields.io/badge/Pyomo-2C2D72?style=for-the-badge)
-![PuLP](https://img.shields.io/badge/PuLP-2C2D72?style=for-the-badge)
 ![CVXPY](https://img.shields.io/badge/CVXPY-2C2D72?style=for-the-badge)
-![Python-MIP](https://img.shields.io/badge/Python--MIP-2C2D72?style=for-the-badge)
+![PuLP](https://img.shields.io/badge/PuLP-2C2D72?style=for-the-badge)
+![Pyomo](https://img.shields.io/badge/Pyomo-2C2D72?style=for-the-badge)
 ![PySCIPOpt](https://img.shields.io/badge/PySCIPOpt-2C2D72?style=for-the-badge)
+![Python-MIP](https://img.shields.io/badge/Python--MIP-2C2D72?style=for-the-badge)
 
 ### R Packages
 
-![ompr](https://img.shields.io/badge/ompr-2C2D72?style=for-the-badge)
-![ROI](https://img.shields.io/badge/ROI-2C2D72?style=for-the-badge)
 ![lpSolve](https://img.shields.io/badge/lpSolve-2C2D72?style=for-the-badge)
+![ompr](https://img.shields.io/badge/ompr-2C2D72?style=for-the-badge)
 ![Rglpk](https://img.shields.io/badge/Rglpk-2C2D72?style=for-the-badge)
+![ROI](https://img.shields.io/badge/ROI-2C2D72?style=for-the-badge)
 ![Rsymphony](https://img.shields.io/badge/Rsymphony-2C2D72?style=for-the-badge)
 
 ### Cross-Language Tools
@@ -258,19 +258,19 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ### Python Libraries
 
-![SciPy Optimize](https://img.shields.io/badge/SciPy%20Optimize-2C2D72?style=for-the-badge)
-![NLopt](https://img.shields.io/badge/NLopt-2C2D72?style=for-the-badge)
-![GEKKO](https://img.shields.io/badge/GEKKO-2C2D72?style=for-the-badge)
 ![CVXOPT](https://img.shields.io/badge/CVXOPT-2C2D72?style=for-the-badge)
+![GEKKO](https://img.shields.io/badge/GEKKO-2C2D72?style=for-the-badge)
+![NLopt](https://img.shields.io/badge/NLopt-2C2D72?style=for-the-badge)
 ![qpsolvers](https://img.shields.io/badge/qpsolvers-2C2D72?style=for-the-badge)
+![SciPy Optimize](https://img.shields.io/badge/SciPy%20Optimize-2C2D72?style=for-the-badge)
 
 ### R Packages
 
-![optimx](https://img.shields.io/badge/optimx-2C2D72?style=for-the-badge)
 ![nloptr](https://img.shields.io/badge/nloptr-2C2D72?style=for-the-badge)
-![Rsolnp](https://img.shields.io/badge/Rsolnp-2C2D72?style=for-the-badge)
-![quadprog](https://img.shields.io/badge/quadprog-2C2D72?style=for-the-badge)
+![optimx](https://img.shields.io/badge/optimx-2C2D72?style=for-the-badge)
 ![osqp](https://img.shields.io/badge/osqp-2C2D72?style=for-the-badge)
+![quadprog](https://img.shields.io/badge/quadprog-2C2D72?style=for-the-badge)
+![Rsolnp](https://img.shields.io/badge/Rsolnp-2C2D72?style=for-the-badge)
 
 ---
 
@@ -278,45 +278,47 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ### Python Libraries
 
-![pymoo](https://img.shields.io/badge/pymoo-2C2D72?style=for-the-badge)
 ![DEAP](https://img.shields.io/badge/DEAP-2C2D72?style=for-the-badge)
-![PyGAD](https://img.shields.io/badge/PyGAD-2C2D72?style=for-the-badge)
 ![MEALPY](https://img.shields.io/badge/MEALPY-2C2D72?style=for-the-badge)
 ![Niapy](https://img.shields.io/badge/Niapy-2C2D72?style=for-the-badge)
+![PyGAD](https://img.shields.io/badge/PyGAD-2C2D72?style=for-the-badge)
+![pymoo](https://img.shields.io/badge/pymoo-2C2D72?style=for-the-badge)
 
 ### R Packages
 
-![GA](https://img.shields.io/badge/GA-2C2D72?style=for-the-badge)
 ![DEoptim](https://img.shields.io/badge/DEoptim-2C2D72?style=for-the-badge)
+![GA](https://img.shields.io/badge/GA-2C2D72?style=for-the-badge)
 ![GenSA](https://img.shields.io/badge/GenSA-2C2D72?style=for-the-badge)
 ![mco](https://img.shields.io/badge/mco-2C2D72?style=for-the-badge)
-![rmoo](https://img.shields.io/badge/rmoo-2C2D72?style=for-the-badge)
-![pso](https://img.shields.io/badge/pso-2C2D72?style=for-the-badge)
 ![NMOF](https://img.shields.io/badge/NMOF-2C2D72?style=for-the-badge)
+![pso](https://img.shields.io/badge/pso-2C2D72?style=for-the-badge)
+![rmoo](https://img.shields.io/badge/rmoo-2C2D72?style=for-the-badge)
 
 ---
 
 ## ⚙️ Optimization Solvers
 
-![Gurobi](https://img.shields.io/badge/Gurobi-2C2D72?style=for-the-badge)
-![IBM ILOG CPLEX Optimization Studio](https://img.shields.io/badge/IBM%20ILOG%20CPLEX%20Optimization%20Studio-2C2D72?style=for-the-badge&logo=ibm&logoColor=white)
-![FICO Xpress](https://img.shields.io/badge/FICO%20Xpress-2C2D72?style=for-the-badge)
-![SCIP](https://img.shields.io/badge/SCIP-2C2D72?style=for-the-badge)
-![HiGHS](https://img.shields.io/badge/HiGHS-2C2D72?style=for-the-badge)
-![GLPK](https://img.shields.io/badge/GLPK-2C2D72?style=for-the-badge)
-![lp_solve](https://img.shields.io/badge/lp__solve-2C2D72?style=for-the-badge)
 ![CBC](https://img.shields.io/badge/CBC-2C2D72?style=for-the-badge)
 ![Coin-OR Clp](https://img.shields.io/badge/Coin--OR%20Clp-2C2D72?style=for-the-badge)
 ![COPT](https://img.shields.io/badge/COPT-2C2D72?style=for-the-badge)
+![FICO Xpress](https://img.shields.io/badge/FICO%20Xpress-2C2D72?style=for-the-badge)
+![GLPK](https://img.shields.io/badge/GLPK-2C2D72?style=for-the-badge)
+![Gurobi](https://img.shields.io/badge/Gurobi-2C2D72?style=for-the-badge)
+![HiGHS](https://img.shields.io/badge/HiGHS-2C2D72?style=for-the-badge)
+![IBM ILOG CPLEX Optimization Studio](https://img.shields.io/badge/IBM%20ILOG%20CPLEX%20Optimization%20Studio-2C2D72?style=for-the-badge&logo=ibm&logoColor=white)
+![lp_solve](https://img.shields.io/badge/lp__solve-2C2D72?style=for-the-badge)
 ![MOSEK](https://img.shields.io/badge/MOSEK-2C2D72?style=for-the-badge)
+![SCIP](https://img.shields.io/badge/SCIP-2C2D72?style=for-the-badge)
 
 ---
 
 ## 📐 Mathematical Optimization Formulations
 
-![Linear Programming](https://img.shields.io/badge/Linear%20Programming%20%28LP%29-2C2D72?style=for-the-badge)
-![Integer Linear Programming](https://img.shields.io/badge/Integer%20Linear%20Programming%20%28ILP%29-2C2D72?style=for-the-badge)
+### Linear Programming
+
 ![Binary Integer Linear Programming](https://img.shields.io/badge/Binary%20Integer%20Linear%20Programming%20%28BILP%29-2C2D72?style=for-the-badge)
+![Integer Linear Programming](https://img.shields.io/badge/Integer%20Linear%20Programming%20%28ILP%29-2C2D72?style=for-the-badge)
+![Linear Programming](https://img.shields.io/badge/Linear%20Programming%20%28LP%29-2C2D72?style=for-the-badge)
 ![Mixed-Integer Linear Programming](https://img.shields.io/badge/Mixed--Integer%20Linear%20Programming%20%28MILP%29-2C2D72?style=for-the-badge)
 
 ---
@@ -325,12 +327,12 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ### Python Libraries
 
-![Qiskit](https://img.shields.io/badge/Qiskit-2C2D72?style=for-the-badge&logo=qiskit&logoColor=white)
 ![Cirq](https://img.shields.io/badge/Cirq-2C2D72?style=for-the-badge&logo=google&logoColor=white)
-![PennyLane](https://img.shields.io/badge/PennyLane-2C2D72?style=for-the-badge)
-![QuTiP](https://img.shields.io/badge/QuTiP-2C2D72?style=for-the-badge)
 ![D-Wave Ocean](https://img.shields.io/badge/D--Wave%20Ocean-2C2D72?style=for-the-badge)
+![PennyLane](https://img.shields.io/badge/PennyLane-2C2D72?style=for-the-badge)
 ![pyQuil](https://img.shields.io/badge/pyQuil-2C2D72?style=for-the-badge)
+![Qiskit](https://img.shields.io/badge/Qiskit-2C2D72?style=for-the-badge&logo=qiskit&logoColor=white)
+![QuTiP](https://img.shields.io/badge/QuTiP-2C2D72?style=for-the-badge)
 
 ### Quantum Computing Platforms
 
@@ -343,9 +345,9 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ### Imperative Programming
 
-![Structured Programming](https://img.shields.io/badge/Structured%20Programming-2C2D72?style=for-the-badge)
-![Procedural Programming](https://img.shields.io/badge/Procedural%20Programming-2C2D72?style=for-the-badge)
 ![Object-Oriented Programming](https://img.shields.io/badge/Object--Oriented%20Programming-2C2D72?style=for-the-badge)
+![Procedural Programming](https://img.shields.io/badge/Procedural%20Programming-2C2D72?style=for-the-badge)
+![Structured Programming](https://img.shields.io/badge/Structured%20Programming-2C2D72?style=for-the-badge)
 
 ### Declarative Programming
 
@@ -366,16 +368,16 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ### Modeling and Diagramming Languages
 
-![Unified Modeling Language](https://img.shields.io/badge/Unified%20Modeling%20Language%20%28UML%29-2C2D72?style=for-the-badge)
 ![Mermaid](https://img.shields.io/badge/Mermaid-2C2D72?style=for-the-badge)
+![Unified Modeling Language](https://img.shields.io/badge/Unified%20Modeling%20Language%20%28UML%29-2C2D72?style=for-the-badge)
 
 ### Modeling and Diagramming Tools
 
-![Enterprise Architect](https://img.shields.io/badge/Enterprise%20Architect-2C2D72?style=for-the-badge)
-![Visual Paradigm](https://img.shields.io/badge/Visual%20Paradigm-2C2D72?style=for-the-badge)
-![StarUML](https://img.shields.io/badge/StarUML-2C2D72?style=for-the-badge)
 ![Astah](https://img.shields.io/badge/Astah-2C2D72?style=for-the-badge)
+![Enterprise Architect](https://img.shields.io/badge/Enterprise%20Architect-2C2D72?style=for-the-badge)
 ![Lucidchart](https://img.shields.io/badge/Lucidchart-2C2D72?style=for-the-badge)
+![StarUML](https://img.shields.io/badge/StarUML-2C2D72?style=for-the-badge)
+![Visual Paradigm](https://img.shields.io/badge/Visual%20Paradigm-2C2D72?style=for-the-badge)
 
 ---
 
@@ -383,23 +385,23 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ### Integrated Development Environments and Code Editors
 
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-2C2D72?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-2C2D72?style=for-the-badge&logo=pycharm&logoColor=white)
-![Spyder IDE](https://img.shields.io/badge/Spyder%20IDE-2C2D72?style=for-the-badge&logo=spyderide&logoColor=white)
-![RStudio IDE](https://img.shields.io/badge/RStudio%20IDE-2C2D72?style=for-the-badge&logo=rstudioide&logoColor=white)
-![Eclipse IDE](https://img.shields.io/badge/Eclipse%20IDE-2C2D72?style=for-the-badge&logo=eclipseide&logoColor=white)
 ![Apache NetBeans](https://img.shields.io/badge/Apache%20NetBeans-2C2D72?style=for-the-badge&logo=apachenetbeanside&logoColor=white)
 ![Code::Blocks](https://img.shields.io/badge/Code%3A%3ABlocks-2C2D72?style=for-the-badge)
+![Eclipse IDE](https://img.shields.io/badge/Eclipse%20IDE-2C2D72?style=for-the-badge&logo=eclipseide&logoColor=white)
 ![Embarcadero](https://img.shields.io/badge/Embarcadero-2C2D72?style=for-the-badge&logo=embarcadero&logoColor=white)
-![SWI-Prolog](https://img.shields.io/badge/SWI--Prolog-2C2D72?style=for-the-badge)
+![PyCharm](https://img.shields.io/badge/PyCharm-2C2D72?style=for-the-badge&logo=pycharm&logoColor=white)
+![RStudio IDE](https://img.shields.io/badge/RStudio%20IDE-2C2D72?style=for-the-badge&logo=rstudioide&logoColor=white)
 ![Simply Fortran](https://img.shields.io/badge/Simply%20Fortran-2C2D72?style=for-the-badge)
 ![SNES-IDE](https://img.shields.io/badge/SNES--IDE-2C2D72?style=for-the-badge)
+![Spyder IDE](https://img.shields.io/badge/Spyder%20IDE-2C2D72?style=for-the-badge&logo=spyderide&logoColor=white)
+![SWI-Prolog](https://img.shields.io/badge/SWI--Prolog-2C2D72?style=for-the-badge)
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-2C2D72?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ### Interactive Computing and Scientific Environments
 
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-2C2D72?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-2C2D72?style=for-the-badge&logo=googlecolab&logoColor=white)
 ![Anaconda](https://img.shields.io/badge/Anaconda-2C2D72?style=for-the-badge&logo=anaconda&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-2C2D72?style=for-the-badge&logo=googlecolab&logoColor=white)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-2C2D72?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ### Embedded Development Tools
 
@@ -417,11 +419,11 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ### Project Management and Collaboration Platforms
 
-![Jira](https://img.shields.io/badge/Jira-2C2D72?style=for-the-badge&logo=jira&logoColor=white)
 ![GitHub Projects](https://img.shields.io/badge/GitHub%20Projects-2C2D72?style=for-the-badge&logo=github&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-2C2D72?style=for-the-badge&logo=gitlab&logoColor=white)
-![Monday.com](https://img.shields.io/badge/Monday.com-2C2D72?style=for-the-badge)
+![Jira](https://img.shields.io/badge/Jira-2C2D72?style=for-the-badge&logo=jira&logoColor=white)
 ![Microsoft Project](https://img.shields.io/badge/Microsoft%20Project-2C2D72?style=for-the-badge)
+![Monday.com](https://img.shields.io/badge/Monday.com-2C2D72?style=for-the-badge)
 
 ### Project Management Knowledge and Practices
 
@@ -431,8 +433,8 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ## 📝 Documentation and Scientific Writing
 
-![Markdown](https://img.shields.io/badge/Markdown-2C2D72?style=for-the-badge&logo=markdown&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-2C2D72?style=for-the-badge&logo=latex&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-2C2D72?style=for-the-badge&logo=markdown&logoColor=white)
 ![Overleaf](https://img.shields.io/badge/Overleaf-2C2D72?style=for-the-badge&logo=overleaf&logoColor=white)
 
 ---
@@ -441,12 +443,12 @@ My professional experience encompasses data science, artificial intelligence, op
 
 ### Linux Distributions
 
-![Debian](https://img.shields.io/badge/Debian-2C2D72?style=for-the-badge&logo=debian&logoColor=white)
-![Ubuntu Server](https://img.shields.io/badge/Ubuntu%20Server-2C2D72?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Fedora](https://img.shields.io/badge/Fedora-2C2D72?style=for-the-badge&logo=fedora&logoColor=white)
-![Red Hat Enterprise Linux](https://img.shields.io/badge/Red%20Hat%20Enterprise%20Linux-2C2D72?style=for-the-badge&logo=redhat&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-2C2D72?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![CAINE](https://img.shields.io/badge/CAINE-2C2D72?style=for-the-badge)
+![Debian](https://img.shields.io/badge/Debian-2C2D72?style=for-the-badge&logo=debian&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-2C2D72?style=for-the-badge&logo=fedora&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-2C2D72?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Red Hat Enterprise Linux](https://img.shields.io/badge/Red%20Hat%20Enterprise%20Linux-2C2D72?style=for-the-badge&logo=redhat&logoColor=white)
+![Ubuntu Server](https://img.shields.io/badge/Ubuntu%20Server-2C2D72?style=for-the-badge&logo=ubuntu&logoColor=white)
 
 ### Microsoft Windows
 
